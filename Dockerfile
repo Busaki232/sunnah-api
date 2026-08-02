@@ -13,3 +13,6 @@ RUN groupadd -g 777 appuser && \
 USER appuser
 
 COPY . /code/
+
+EXPOSE 10000
+CMD ["sh", "-c", "flask run --host=0.0.0.0 --port=${PORT:-10000}"]
