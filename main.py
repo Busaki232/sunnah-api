@@ -5,7 +5,7 @@ from sqlalchemy import and_, func, or_
 from werkzeug.exceptions import HTTPException
 
 app = Flask(__name__)
-CORS(app, resources={r"/v1/*": {"origins": ["http://localhost:8080", "http://127.0.0.1:8080"]}})
+CORS(app, resources={r"/v1/*": {"origins": "*"}})
 app.config.from_object("config.Config")
 
 from models import HadithCollection, Book, Chapter, Hadith
