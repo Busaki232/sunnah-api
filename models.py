@@ -16,8 +16,9 @@ def is_number(s):
         return False
 
 
+
 class HadithCollection(db.Model):
-    __tablename__ = "Collections"
+    __table__ = db.metadata.tables["Collections"]
 
     def serialize(self):
         return {
